@@ -1,6 +1,3 @@
-
-### Using the framework
-
 After setting up your project, the first thing that you'll probably want to do is to declare an instance of the framework and create a route.
 
 #### Declaring an instance
