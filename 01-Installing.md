@@ -1,5 +1,3 @@
-### Installing
-
 This framework has been published to both NPM and Bower.
 
 **Installing through bower**
