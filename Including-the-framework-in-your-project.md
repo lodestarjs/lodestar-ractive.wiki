@@ -1,5 +1,3 @@
-### Including the framework in your project
-
 This framework is dependant on Ractive, so far it has been tested to work with `0.7.3`.
 
 After installing both Ractive and lodestar-ractive to your project, include them both at the bottom of your file in the following order:
