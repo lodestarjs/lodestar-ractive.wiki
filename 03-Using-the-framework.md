@@ -22,15 +22,19 @@ var router = new LodeRactive();
 
 router.createRoute({
   path: '/',
-  controller: function() {
-    console.log('I am the index route!');
+  controller: {
+    controler: function() {
+      console.log('I am the index route!');
+    }
   }
 });
 
 router.createRoute({
   path: '[/]dashboard',
-  controller: function() {
-    console.log('I am a child of that ^ index route!');
+  controller: {
+    controller: function() {
+      console.log('I am a child of that ^ index route!');
+    }
   }
 });
 
@@ -50,9 +54,6 @@ var router = new LodeRactive();
 
 router.createRoute({
   path: '/',
-  controller: function() {
-    console.log('I am the index route!');
-  },
   view: {
     el: '#target-element',
     template: '<h1> I am a header </h1>'
@@ -70,17 +71,18 @@ var router = new LodeRactive();
 
 router.createRoute({
   path: '/',
-  controller: function() {
-    console.log('I am the index route!');
+  controller: {
+
+    actions: {
+      sayHi: function(){
+        alert('Hi!');
+      }
+    }
+
   },
   view: {
     el: '#target-element',
     template: '<h1 on-click="sayHi"> I am a header </h1>'
-  },
-  actions: {
-    sayHi: function(){
-      alert('Hi!');
-    }
   }
 });
 ```
