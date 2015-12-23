@@ -1,6 +1,5 @@
 _A combination of the [LodestarJS-Router](https://github.com/lodestarjs/lodestar-router) and [RactiveJS](https://github.com/ractivejs/ractive) in one place as a proof of concept, presented as a framework._
 
-[![Gitter](https://badges.gitter.im/lodestarjs/lodestar-ractive.svg)](https://gitter.im/lodestarjs/lodestar-ractive?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 ***
 
 ## Navigation
@@ -10,3 +9,7 @@ _A combination of the [LodestarJS-Router](https://github.com/lodestarjs/lodestar
 - [Configuration](https://github.com/lodestarjs/lodestar-ractive/wiki/04-Configuration)
 - [Tests](https://github.com/lodestarjs/lodestar-ractive/wiki/05-Tests)
 - [Contributing](https://github.com/lodestarjs/lodestar-ractive/wiki/06-Contributing)
+
+***
+
+[![Gitter](https://badges.gitter.im/lodestarjs/lodestar-ractive.svg)](https://gitter.im/lodestarjs/lodestar-ractive?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
