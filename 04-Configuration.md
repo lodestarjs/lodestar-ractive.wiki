@@ -1,5 +1,3 @@
-#### Configuring
-
 The available options to configure are the following with their defaults:
 
 ```
