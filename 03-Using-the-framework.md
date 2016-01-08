@@ -10,11 +10,13 @@ var router = new LodeRactive(/* Configure using an object */);
 
 #### Creating Routes
 
-Creating a route accepts an [Object](#An-object) of options.
+Creating a route accepts an Object of options.
 
 As the router operates by a hierarchy, you may be wondering how this shorthand would map to that hierarchy?
 
 Simple! To declare a parent to a current route you wrap that part of the route in square brackets. For example:
+
+**Note:** If you have two similar URLS, the one that was declared first will take priority.
 
 **Example**
 ```
