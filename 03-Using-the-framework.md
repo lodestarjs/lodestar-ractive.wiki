@@ -40,6 +40,46 @@ router.createRoute({
 
 ```
 
+### Dynamic Segments
+
+Also as part of the routes, you can declare dynamic segments such as `:` or `*`. These dynamic segments allow for values that you may not yet know the value of to be provided such as a blog id. This data is then passed to your controller so that you can use it.
+
+#### `:`
+
+This allows you to add one dynamic segment to your url:
+
+**Example**
+```
+router.createRoute({
+  path: '[/blog]/:id',
+  controller: {
+    controller: function( data ) {
+      console.log(data.id + ': This is the id of the blog!' );
+    }
+  }
+});
+
+```
+
+
+#### `*`
+
+This is a wildcard segment and allows for any amount of values to occur in your url and will return the data to your controller as an array of values:
+
+E.g. '/blog/hello/1/2/3' will be matched to '[/blog]/*anything'.
+
+**Example**
+```
+router.createRoute({
+  path: '[/blog]/*anything',
+  controller: {
+    controller: function( data ) {
+      console.log(data.anything + ': This is the array of wildcard values' );
+    }
+  }
+});
+
+```
 #### Adding Views, Actions and Models
 
 This is where Ractive comes in. If you pass the view option to createRoute, then you can make use of Ractive nearly the same as normal. I say nearly as we have changed how the events work a bit but I'll come to that in a [second](#actions).
