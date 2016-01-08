@@ -16,8 +16,6 @@ As the router operates by a hierarchy, you may be wondering how this shorthand w
 
 Simple! To declare a parent to a current route you wrap that part of the route in square brackets. For example:
 
-**Note:** If you have two similar URLS, the one that was declared first will take priority.
-
 **Example**
 ```
 var router = new LodeRactive();
@@ -45,6 +43,8 @@ router.createRoute({
 ### Dynamic Segments
 
 Also as part of the routes, you can declare dynamic segments such as `:` or `*`. These dynamic segments allow for values that you may not yet know the value of to be provided such as a blog id. This data is then passed to your controller so that you can use it.
+
+**Note:** By using Dynamic Segments, if you have two similar URLS that would match, the one that was declared first will take priority.
 
 #### Dynamic Segment - `:`
 
