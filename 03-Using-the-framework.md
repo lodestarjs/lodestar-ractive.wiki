@@ -2,7 +2,7 @@ After setting up your project, the first thing that you'll probably want to do i
 
 #### Declaring an instance
 
-After including the router in your project, declare a new instance of it. While creating a new instance, you can optionally pass it some config options to control how your router should behave, [see config](#configuring).
+After including the router in your project, declare a new instance of it. While creating a new instance, you can optionally pass it some config options to control how your router should behave, [see config](https://github.com/lodestarjs/lodestar-ractive/wiki/04-Configuration).
 
 ```
 var router = new LodeRactive(/* Configure using an object */);
