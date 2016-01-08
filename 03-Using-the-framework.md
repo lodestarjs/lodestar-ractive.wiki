@@ -44,7 +44,7 @@ router.createRoute({
 
 Also as part of the routes, you can declare dynamic segments such as `:` or `*`. These dynamic segments allow for values that you may not yet know the value of to be provided such as a blog id. This data is then passed to your controller so that you can use it.
 
-#### `:`
+#### Dynamic Segment - `:`
 
 This allows you to add one dynamic segment to your url:
 
@@ -62,7 +62,7 @@ router.createRoute({
 ```
 
 
-#### `*`
+#### Wildcard Segment - `*`
 
 This is a wildcard segment and allows for any amount of values to occur in your url and will return the data to your controller as an array of values:
 
