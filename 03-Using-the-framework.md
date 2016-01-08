@@ -154,6 +154,6 @@ router.createRoute({
 });
 ```
 
-#### Side not about controllers
+#### Side note about controllers
 
 **One thing** that you may notice, is that you will see the keyword controller is nested with an object named controller. This is because we will be building a cli and we think it will provide clarity when code becomes   separated e.g. controllers into their own files. See our homepage [source code](https://github.com/lodestarjs/lodestar-ractive/tree/gh-pages/src/js) for an example!
