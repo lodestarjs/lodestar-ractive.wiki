@@ -14,7 +14,7 @@ This option will log all of the issues that are encountered by Ractive and the R
 
 #### useHistory
 
-If this is set to true, then if the History API is available then the hash will be removed from the url and use pushState to put the current state into the URL.
+If this is set to true, then if the History API is available then the framework will stop listening for hashchange events and start start using pushState. This will allow you to remove the hash from all of your links.
 
 If you are not using history, in your HTML, you will have to link to pages by having the hash present in the href.
 
@@ -22,6 +22,8 @@ If you are not using history, in your HTML, you will have to link to pages by ha
 ```
 <a href="#/blog">To the blog!</a>
 ```
+
+**Note:** If you want to use the history API you will need to have your site correctly set up so that it can handle the page correctly on refresh.
 
 #### loggingLevel
 
