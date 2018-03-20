@@ -23,7 +23,7 @@ var router = new LodeRactive();
 router.createRoute({
   path: '/',
   controller: {
-    controler: function() {
+    controller: function() {
       console.log('I am the index route!');
     }
   }
